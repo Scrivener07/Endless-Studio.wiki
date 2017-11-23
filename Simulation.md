@@ -1,6 +1,4 @@
-# Simulation Documentation
-
-##    Simulation descriptor
+#    Simulation descriptor
 
 The name of the descriptor must be unique and must follow the rule: Name = Type + Unique identifier.
 In the descriptor content define the simulation properties, then simulation modifiers. Properties have to be defined before the first modifier.
@@ -100,5 +98,3 @@ Example:
    3. Value ^= Power
    4. FinalValue += Percent * Value
    5. FinalValue = Force
-
-[Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
