@@ -1,11 +1,11 @@
 Endless Space 2 includes some embedded runtime tools that are useful for developers and modders. 
 Here you will find an attempt to document the features of these tools.
 
-## Setup
+# Setup
 To enable these tools, Endless Space 2 must be launched with the _--enablemoddingtools_ launch parameter.
 There are a few ways to go about launching the game with this parameter such as the Steam launch option, windows shortcuts, or the command line.
 
-### Steam
+## Steam
 Follow these steps to enable modding tools whenever the game is launched from the Steam client.
 * Launch and open the Steam client.
 * Navigate to the steam client **Library**.
@@ -13,13 +13,14 @@ Follow these steps to enable modding tools whenever the game is launched from th
 * Navigate to the **GENERAL** tab and select **SET LAUNCH OPTIONS...**.
 * In the text input dialog that will appear, enter the parameter `--enablemoddingtools` and select **OK**.
 
-### Shortcuts
+## Shortcuts
 The following shortcut settings will launch Endless Space 2 directly with the _--enablemoddingtools_ parameter. 
 Using the parameter on _EndlessSpace2.exe_ directly will cause the Steam client to warn you with a popup dialog. 
 If this warning dialog is not prefered then it may be suppressed by using the _Windows Shortcut - No Warning_ shortcut settings.
+
 ![The steam launch warning dialog.](https://github.com/Scrivener07/Endless-Studio/wiki//Images/ModdingTools_LaunchWarning.png)
 
-###### Steam Weblink
+###### Steam Web Link
 * Launch and open the Steam client.
 * Navigate to the steam client **Library**.
 * Right click Endless Space 2 and select **Create Desktop Shortcut**.
@@ -39,7 +40,7 @@ If this warning dialog is not prefered then it may be suppressed by using the _W
 * * **Target**: `"C:\Steam\Steam.exe" -applaunch 392110 -nosplash --enablemoddingtools`
 * * **Start in**: `"C:\Steam\SteamApps\common\Endless Space 2"`
 
-### Command Line
+## Command Line
 Follow these steps to enable modding tools whenever the game is launched from the command line.
 * Launch a command line terminal.
 * Change the current working directory to _C:\Steam\SteamApps\common\Endless Space 2_.
@@ -47,8 +48,8 @@ Follow these steps to enable modding tools whenever the game is launched from th
 * Execute `EndlessSpace2.exe` with the _--enablemoddingtools_ parameter.
 * * `EndlessSpace2.exe --enablemoddingtools`
 
-## Usage
+# Usage
 After the Endless Space 2 has been launched with the _--enablemoddingtools_ parameter the developer overlay may be displayed. To display the overlay simply press press `Shift` + `F1`.
 
-## Notes
+# Notes
 * `Shift` + `F2` appears to add an amount of resources to an empire.
