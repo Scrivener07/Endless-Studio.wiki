@@ -29,7 +29,6 @@ Do the same operation if you want to disable them.
 ### Steam Workshop
 Before uploading or updating a modification, be sure to have accepted the last Steam subscriber agreement or your mod will not appear on Steam Workshop.
 A subscriber agreement reminder button is displayed on the top right or the mod manager screen.
-If you don't, 
 
 ### Upload and Update
 If a _local_ modification is not already uploaded to Steam Workshop, an _upload_ button will be displayed in the mod manager.
