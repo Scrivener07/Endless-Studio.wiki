@@ -1,0 +1,24 @@
+Commands
+* TransferResources
+* CreateSenator
+* UnlockPolitics
+* SetInitialPoliticsSupport
+* SetGovernment
+* AddHomeSystemRepresentatives
+* CreateHomeSystemImprovement
+* CreateFleet_HomeSystem
+* CreateFleet
+* CreateMotherships
+* StartTemporaryEffect
+* UnlockTechnology
+* UnlockLaw
+* ActivateLaw
+* UnlockShipDesign
+* UnlockBattleAction
+* RecruitHero
+* SetHomePlanetDepletion
+* SetHomeSystemManpowerPercentage
+* SetFleetsManpowerPercentage
+* UnlockPlay
+* AddMinorPopulation
+* RevealNeighbours
