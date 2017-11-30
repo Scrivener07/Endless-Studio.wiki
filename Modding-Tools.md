@@ -13,8 +13,6 @@ Follow these steps to enable modding tools whenever the game is launched from th
 * Navigate to the `GENERAL` tab and select **SET LAUNCH OPTIONS...**.
 * In the text input dialog that will appear, enter the parameter `--enablemoddingtools` and select **OK**.
 
-Endless Space 2 will now be launched with modding tools enabled when launched from the Steam client.
-
 ### Shortcuts
 _Pending_
 
