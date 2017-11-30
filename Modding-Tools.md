@@ -14,7 +14,25 @@ Follow these steps to enable modding tools whenever the game is launched from th
 * In the text input dialog that will appear, enter the parameter `--enablemoddingtools` and select **OK**.
 
 ### Shortcuts
-_Pending_
+The following shortcut settings will launch Endless Space 2 directly with the `--enablemoddingtools` parameter. 
+* Navigate to `EndlessSpace2.exe`, right click and select `Send to` > `Desktop`.
+* Navigate to the desktop and modify the created shortcut to have the following settings.
+ 
+##### Direct Short
+###### Windows Shortcut
+* **Target**: "C:\Steam\SteamApps\common\Endless Space 2\EndlessSpace2.exe" --enablemoddingtools
+* **Start in**: "C:\Steam\SteamApps\common\Endless Space 2"
+
+Using the `--enablemoddingtools` parameter on `EndlessSpace2.exe` directly will cause the Steam client to warn you with a popup dialog. See below..
+
+![The steam launch warning dialog.](https://github.com/Scrivener07/Endless-Studio/wiki//Images/ModdingTools_LaunchWarning.png)
+
+If this warning dialog is not prefered then it may be suppressed by using different shortcut settings.
+
+##### Indirect Shortcut
+###### Windows Shortcut
+* **Target**: "C:\Steam\Steam.exe" -applaunch 392110 -nosplash --enablemoddingtools
+* **Start in**: "C:\Steam\SteamApps\common\Endless Space 2"
 
 ### Command Line
 _Pending_
