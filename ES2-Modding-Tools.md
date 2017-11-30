@@ -49,7 +49,7 @@ Follow these steps to enable modding tools whenever the game is launched from th
 * * `EndlessSpace2.exe --enablemoddingtools`
 
 # Usage
-After the Endless Space 2 has been launched with the _--enablemoddingtools_ parameter the developer overlay may be displayed. To display the overlay simply press press `Shift` + `F1`.
+After the Endless Space 2 has been launched with the _--enablemoddingtools_ parameter the developer overlay may be displayed. To display the overlay simply press `Shift` + `F1`.
 
 # Notes
 * `Shift` + `F2` appears to add an amount of resources to an empire.
