@@ -20,8 +20,8 @@ The following shortcut settings will launch Endless Space 2 directly with the `-
  
 ##### Direct Short
 ###### Windows Shortcut
-* **Target**: "C:\Steam\SteamApps\common\Endless Space 2\EndlessSpace2.exe" --enablemoddingtools
-* **Start in**: "C:\Steam\SteamApps\common\Endless Space 2"
+* **Target**: `"C:\Steam\SteamApps\common\Endless Space 2\EndlessSpace2.exe" --enablemoddingtools`
+* **Start in**: `"C:\Steam\SteamApps\common\Endless Space 2"`
 
 Using the `--enablemoddingtools` parameter on `EndlessSpace2.exe` directly will cause the Steam client to warn you with a popup dialog. See below..
 
@@ -31,8 +31,8 @@ If this warning dialog is not prefered then it may be suppressed by using differ
 
 ##### Indirect Shortcut
 ###### Windows Shortcut
-* **Target**: "C:\Steam\Steam.exe" -applaunch 392110 -nosplash --enablemoddingtools
-* **Start in**: "C:\Steam\SteamApps\common\Endless Space 2"
+* **Target**: `"C:\Steam\Steam.exe"` -applaunch 392110 -nosplash --enablemoddingtools
+* **Start in**: `"C:\Steam\SteamApps\common\Endless Space 2"`
 
 ### Command Line
 _Pending_
