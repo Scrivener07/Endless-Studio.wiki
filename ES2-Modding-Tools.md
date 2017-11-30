@@ -52,4 +52,5 @@ Follow these steps to enable modding tools whenever the game is launched from th
 After the Endless Space 2 has been launched with the _--enablemoddingtools_ parameter the developer overlay may be displayed. To display the overlay simply press `Shift` + `F1`.
 
 # Notes
-* `Shift` + `F2` appears to add an amount of resources to an empire.
+* `Shift` + `F2` appears to add a large amount of resources to an empire.
+* `Shift` + `F3` appears to reveal the entire galaxy map.
