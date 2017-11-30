@@ -54,3 +54,4 @@ After the Endless Space 2 has been launched with the _--enablemoddingtools_ para
 # Notes
 * `Shift` + `F2` appears to add a large amount of resources to an empire.
 * `Shift` + `F3` appears to reveal the entire galaxy map.
+* `Shift` + `F6` appears to enable `Full Control`. This allows you to control any empires fleet.
