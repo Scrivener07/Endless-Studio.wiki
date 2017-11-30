@@ -10,7 +10,7 @@ Follow these steps to enable modding tools whenever the game is launched from th
 * Launch and open the Steam client.
 * Navigate to the steam client **Library**.
 * Right click Endless Space 2 and select **Properties**.
-* Navigate to the `GENERAL` tab and select **SET LAUNCH OPTIONS...**.
+* Navigate to the **GENERAL** tab and select **SET LAUNCH OPTIONS...**.
 * In the text input dialog that will appear, enter the parameter `--enablemoddingtools` and select **OK**.
 
 ### Shortcuts
@@ -28,15 +28,15 @@ If this warning dialog is not prefered then it may be suppressed by using the _W
 * * **Shortcut key**: `None`
 
 ###### Windows Shortcut
-* Navigate to `EndlessSpace2.exe`, right click and select `Send to` > `Desktop`.
+* Navigate to `EndlessSpace2.exe`, right click and select **Send to** > **Desktop**.
 * Navigate to the desktop and modify the created shortcut to have the following settings.
 * * **Target**: `"C:\Steam\SteamApps\common\Endless Space 2\EndlessSpace2.exe" --enablemoddingtools`
 * * **Start in**: `"C:\Steam\SteamApps\common\Endless Space 2"`
 
 ###### Windows Shortcut - No Warning
-* Navigate to `Steam.exe`, right click and select `Send to` > `Desktop`.
+* Navigate to `Steam.exe`, right click and select **Send to** > **Desktop**.
 * Navigate to the desktop and modify the created shortcut to have the following settings.
-* * **Target**: `"C:\Steam\Steam.exe"` -applaunch 392110 -nosplash --enablemoddingtools
+* * **Target**: `"C:\Steam\Steam.exe" -applaunch 392110 -nosplash --enablemoddingtools`
 * * **Start in**: `"C:\Steam\SteamApps\common\Endless Space 2"`
 
 ### Command Line
